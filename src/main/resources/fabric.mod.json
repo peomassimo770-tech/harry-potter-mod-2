@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hpmod",
+  "version": "${version}",
+  "name": "Harry Potter Wands",
+  "description": "Bacchetta magica con tutti gli incantesimi di Harry Potter.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["it.hpmod.HarryPotterMod"],
+    "client": ["it.hpmod.HarryPotterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
